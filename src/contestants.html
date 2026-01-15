@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Itinerario de un viaje a París - experiencia personal y recomendaciones.">
+    <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss">
+    <title>PEC1. NADIA DIAZ CANO - Paris</title>
+    <link rel="icon" href="./assets/images/logo1.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=KoHo:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white text-gray-800">
+    <!-- NAVBAR -->
+    <header class="bg-white">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold text-black-600">Cooking Contest 2024 Edition</h1>
+            <nav class="space-x-2 text-sm font-medium">
+                <a href="index.html" class="px-5 py-2 rounded-lg transition-colors hover:bg-black hover:text-white">
+                    Home
+                </a>
+                <a href="participantes.html"
+                    class="px-5 py-2 rounded-lg transition-colors hover:bg-black hover:text-white">
+                    The contest
+                </a>
+                <a href="#" class="px-5 py-2 rounded-lg transition-colors hover:bg-black hover:text-white">
+                    Recipes
+                </a>
+                <a href="#" class="px-5 py-2 rounded-lg transition-colors hover:bg-black hover:text-white">
+                    Contestants
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="bg-white-600 text-white py-16">
+        <div class="max-w-4xl mx-auto text-center px-6">
+            <h2 class="text-4xl font-bold mb-4 text-black">Contestants</h2>
+            <p class="text-lg opacity-90 text-black mb-8">
+                This section describes the recipes of the best contestants
+            </p>
+            <img src="./assets/images/cocina1.jpg" alt="Grupo cocinando en taller"
+                class="w-full h-auto mx-auto rounded-lg" />
+        </div>
+    </section>
+
+    <!-- RECIPES -->
+    <section class="max-w-7xl mx-auto px-6 py-16">
+        <h3 class="text-3xl font-bold mb-3">The Recipes</h3>
+        <p class="text-lg text-gray-600 mb-10">
+            These are the recipes of the best contestants
+        </p>
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Card 1 -->
+            <div class="bg-white rounded-xl shadow p-6">
+                <!-- Título -->
+                <h4 class="text-xl font-semibold mb-4">
+                    Cajun Seafood Pasta
+                </h4>
+                <!-- Contenido -->
+                <div class="flex gap-4">
+                    <!-- Imagen -->
+                    <img src="./assets/images/julian.jpg" alt="Cajun Seafood Pasta"
+                        class="w-16 h-16 rounded-full object-cover flex-shrink-0" />
+                    <!-- Texto -->
+                    <div>
+                        <p class="text-sm font-semibold text-gray-800 mb-1">
+                            John Cooper
+                        </p>
+                        <p class="text-gray-700 text-sm">
+                            This Cajun seafood pasta recipe is a hot one, but delicious!
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="bg-white rounded-xl shadow p-6">
+
+                <!-- Título -->
+                <h4 class="text-xl font-semibold mb-4">
+                    Cedar Planked Salmon
+                </h4>
+                <!-- Contenido -->
+                <div class="flex gap-4">
+                    <!-- Imagen -->
+                    <img src="./assets/images/laura_nerea.jpg" alt="Cedar Planked Salmon"
+                        class="w-16 h-16 rounded-full object-cover flex-shrink-0" />
+                    <!-- Texto -->
+                    <div>
+                        <p class="text-sm font-semibold text-gray-800 mb-1">
+                            Marta Alonso
+                        </p>
+                        <p class="text-gray-700 text-sm">
+                            Salmon reaches its full potential when it's grilled on top of a cedar plank.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="bg-white rounded-xl shadow p-6">
+                <!-- Título -->
+                <h4 class="text-xl font-semibold mb-4">
+                    Poulet au Vinaigre
+                </h4>
+                <!-- Contenido -->
+                <div class="flex gap-4">
+                    <!-- Imagen -->
+                    <img src="./assets/images/maria.jpg" alt="Poulet au Vinaigre"
+                        class="w-16 h-16 rounded-full object-cover flex-shrink-0" />
+                    <!-- Texto -->
+                    <div>
+                        <p class="text-sm font-semibold text-gray-800 mb-1">
+                            Mary Ann Stones
+                        </p>
+                        <p class="text-gray-700 text-sm">
+                            Irresistible chicken, cooked with vinegar.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- FOOTER -->
+    <footer class="bg-white border-t border-gray-200 mt-16">
+        <div class="max-w-7xl mx-auto px-6 py-12">
+            <!-- Grid principal -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Columna izquierda -->
+                <div class="flex flex-col justify-between space-y-6">
+                    <!-- Título -->
+                    <h3 class="text-sm text-gray-500">
+                        Cooking contest 2024 edition
+                    </h3>
+                    <!-- Social media -->
+                    <div class="flex gap-4" aria-label="Social links">
+                        <a href="#" class="text-gray-500 hover:text-gray-900 text-lg transition-colors"
+                            aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-gray-900 text-lg transition-colors"
+                            aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-gray-900 text-lg transition-colors"
+                            aria-label="YouTube">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-gray-900 text-lg transition-colors"
+                            aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Columna derecha -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 text-sm">
+                    <!-- Recipes -->
+                    <div>
+                        <h4 class="font-semibold mb-3">Recipes</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-500 hover:text-gray-900  transition-colors">Cajun seafood
+                                    pasta</a></li>
+                            <li><a href="#" class="text-gray-500 hover:text-gray-900  transition-colors">Cedar planked
+                                    salmon</a></li>
+                            <li><a href="#" class="text-gray-500 hover:text-gray-900  transition-colors">Poulet au
+                                    vinaigre</a></li>
+                        </ul>
+                    </div>
+                    <!-- Contestants -->
+                    <div>
+                        <h4 class="font-semibold mb-3">Contestants</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-500 hover:text-gray-900  transition-colors">John Cooper</a>
+                            </li>
+                            <li><a href="#" class="text-gray-500 hover:text-gray-900  transition-colors">Marta
+                                    Alonso</a></li>
+                            <li><a href="#" class="text-gray-500 hover:text-gray-900  transition-colors">Mary Ann
+                                    Stones</a></li>
+                        </ul>
+                    </div>
+                    <!-- Contest editions -->
+                    <div>
+                        <h4 class="font-semibold mb-3">Contest editions</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-500 hover:text-gray-900  transition-colors">2024</a></li>
+                            <li><a href="#" class="text-gray-500 hover:text-gray-900  transition-colors">2023</a></li>
+                            <li><a href="#" class="text-gray-500 hover:text-gray-900  transition-colors">2022</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Itinerario de un viaje a París - experiencia personal y recomendaciones.">
+    <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss">
+    <title>PEC1. NADIA DIAZ CANO - Paris</title>
+    <link rel="icon" href="./assets/images/logo1.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=KoHo:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <include src="./views/header.html"></include>
+    <main class="menu-container py-8">
+        <include src="./views/breadcrumb.html" locals='{"pageName": "Articulo"}'></include>
+        <article class="bg-uoc-black p-8" aria-labelledby="articulo-title">
+            <header class="mb-8">
+                <h1 id="articulo-title" class="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">Tradición,
+                    Comunidad y Sabores: Así Nacen las Jornadas de Cocina
+                    Tradicional</h1>
+            </header>
+
+            <div class="grid grid-cols-1 md:grid-cols-[300px_1fr] gap-8">
+                <blockquote class="bg-gray-50 border-l-4 border-gray-800 p-6 italic">
+                    <p class="text-lg mb-4">La cocina tradicional no solo es una forma de alimentarnos, sino también una
+                        manera de transmitir
+                        historias, recuerdos y cultura. </p>
+                    <cite class="not-italic text-sm text-gray-600">— Ayuntamiento de Villa Sabrosa</cite>
+                </blockquote>
+
+                <div>
+                    <p class="text-base leading-relaxed mb-6">La cocina tradicional no solo es una forma de
+                        alimentarnos, sino también una manera de
+                        transmitir historias, recuerdos y cultura. Con esta idea en mente, un grupo de amigos y
+                        colaboradores del
+                        Ayuntamiento de Villa Sabrosa decidimos poner en marcha las Jornadas de Cocina Tradicional 2025,
+                        un evento
+                        creado para celebrar los platos de siempre y acercarlos a todas las generaciones.</p>
+                </div>
+                <div class="md:col-span-2">
+                    <hr class="border-t border-gray-300 my-6" />
+                    <ol class="space-y-6">
+                        <include src="./views/numbered-item.html" locals='{"number": "1", "title": "Programa variado", "description": "Charlas, talleres y degustaciones diseñadas para mostrar técnicas y recetas tradicionales con ingredientes locales."}'></include>
+
+                        <include src="./views/numbered-item.html" locals='{"number": "2", "title": "Talleres prácticos", "description": "Sesiones donde los asistentes pueden aprender a cocinar platos de cuchara, panes y repostería tradicional."}'></include>
+
+                        <include src="./views/numbered-item.html" locals='{"number": "3", "title": "Degustaciones", "description": "Espacios de cata para descubrir sabores locales y productos de temporada, apoyando a productores de la zona."}'></include>
+                    </ol>
+                    <hr class="border-t border-gray-300 my-6" />
+
+                    <p class="text-base leading-relaxed mb-6">Durante meses hemos recopilado recetas antiguas,
+                        contactado con expertos locales y trabajado codo con codo
+                        con asociaciones vecinales para construir un programa dinámico y completo. Nuestro objetivo es
+                        sencillo:
+                        ofrecer un espacio donde aprender, experimentar y compartir la riqueza culinaria que nos
+                        identifica como
+                        comunidad.</p>
+                    <figure class="my-8">
+                        <img src="./assets/images/cocina2.jpg" alt="Mesa rústica con ingredientes tradicionales"
+                            class="w-full max-w-2xl h-auto mx-auto rounded-lg" />
+                        <figcaption class="text-sm text-gray-600 mt-2 text-center">Mesa rústica con ingredientes
+                            tradicionales: aceite, tomate, pan,
+                            verduras frescas.</figcaption>
+                    </figure>
+
+                    <p class="text-base leading-relaxed mb-6">El evento contará con charlas impartidas por historiadores
+                        gastronómicos, así como talleres prácticos en
+                        los que los asistentes podrán preparar platos tradicionales con ingredientes locales. También se
+                        ofrecerán
+                        degustaciones, demostraciones en vivo y actividades diseñadas para promover la cocina sostenible
+                        y el
+                        consumo responsable.</p>
+
+
+                    <p class="text-base leading-relaxed mb-6">Creemos firmemente que estas jornadas pueden convertirse
+                        en una cita anual en la que tradición e innovación
+                        se den la mano. Tanto si vienes a aprender técnicas nuevas como a reencontrarte con sabores del
+                        pasado,
+                        estamos seguros de que encontrarás algo que te inspire.</p>
+
+                    <figure class="my-8">
+                        <img src="./assets/images/cocina1.jpg" alt="Grupo cocinando en taller"
+                            class="w-full max-w-2xl h-auto mx-auto rounded-lg" />
+                        <figcaption class="text-sm text-gray-600 mt-2 text-center">Un grupo de personas cocinando en un
+                            taller, con utensilios de madera
+                            y recetas antiguas.</figcaption>
+                    </figure>
+                </div>
+            </div>
+            <p class="text-base leading-relaxed my-6">Te invitamos a unirte a nosotros del 12 al 14 de mayo en Villa
+                Sabrosa para celebrar juntos la cocina
+                tradicional. Ven con tu familia y amigos, y descubre cómo los sabores de siempre pueden unirnos y
+                enriquecernos
+                a todos.</p>
+
+
+
+        </article>
+    </main>
+    <include src="./views/footer.html"></include>
+    <script type="module" src="./assets/scripts/main.js"></script>
+</body>
+
+</html>

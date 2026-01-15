@@ -1,0 +1,25 @@
+/**
+ * Import any npm dependencies in this file
+ * see commented examples below
+ */
+ @import "tailwindcss/index.css";
+ @import "@fortawesome/fontawesome-free/css/all.css";
+
+// @import "some-node-module";
+// @import "@some-company/some-node-module";
+
+@layer theme {
+  :root {
+    --color-uoc-corporate: #000078;
+    --color-uoc-masterbrand: #73edff;
+    --color-uoc-white: #e3f9ff;
+    --color-uoc-black: #000000;
+    --font-base: 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+    --font-secondary: 'Georgia', 'Times New Roman', serif;
+    --spacing-128: 32rem;
+    --spacing-144: 36rem;
+    --radius-4xl: 2rem;
+    --text-xxs: 0.65rem;
+    --breakpoint-xs: 420px;
+  }
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Itinerario de un viaje a París - experiencia personal y recomendaciones.">
+
+    <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss">
+
+    <title>PEC1. NADIA DIAZ CANO - Paris</title>
+    <link rel="icon" href="./assets/images/logo1.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=KoHo:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <include src="./views/header.html"></include>
+    <main class="menu-container py-8">
+
+        <section aria-labelledby="participantes-title">
+            <include src="./views/breadcrumb.html" locals='{"pageName": "Participantes"}'></include>
+
+            <h1 id="participantes-title" class="text-4xl font-bold text-gray-900 mb-8">Participantes en las Jornadas
+            </h1>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <include src="./views/participant-card.html" locals='{"image": "./assets/images/maria.jpg", "imageAlt": "Card image Maria", "name": "María Antúnez – Cocinera tradicional", "description": "Especialista en cocina de guisos y platos de cuchara. Más de 20 años investigando recetas locales transmitidas de generación en generación."}'></include>
+
+                <include src="./views/participant-card.html" locals='{"image": "./assets/images/julian.jpg", "imageAlt": "Card image Julián", "name": "Julián Herrera – Panadero artesano", "description": "Reconocido por su masa madre centenaria y por su defensa de los métodos de fermentación lenta.."}'></include>
+
+                <include src="./views/participant-card.html" locals='{"image": "./assets/images/laura_nerea.jpg", "imageAlt": "Card image Laura y Nerea", "name": "Laura y Nerea Campos – Repostería familiar", "description": "Hermanas y tercera generación de reposteras. Expertas en dulces festivos y repostería conventual."}'></include>
+
+                <include src="./views/participant-card.html" locals='{"image": "./assets/images/dr_felix.jpg", "imageAlt": "Card image Dr. Félix Montoro", "name": "Dr. Félix Montoro – Historiador gastronómico", "description": "Investigador de la evolución culinaria en regiones rurales y del papel de la comida como elemento cultural."}'></include>
+
+                <include src="./views/participant-card.html" locals='{"image": "./assets/images/pepe.jpg", "imageAlt": "Card image Pepe", "name": "Pepe \"El Brasa\" – Maestro parrillero", "description": "Conocido por su dominio de las técnicas de fuego directo y ahumados tradicionales."}'></include>
+
+                <include src="./views/participant-card.html" locals='{"image": "./assets/images/marta.jpg", "imageAlt": "Card image Marta", "name": "Marta Lozano – Agricultora ecológica", "description": "Dedicada al cultivo de productos locales de temporada. Ofrecerá una charla sobre ingredientes tradicionales y sostenibilidad."}'></include>
+
+                <include src="./views/participant-card.html" locals='{"image": "./assets/images/cucharones_unidos.jpg", "imageAlt": "Card image Colectivo Cucharones Unidos", "name": "Colectivo \"Cucharones Unidos\"", "description": "Grupo organizador formado por aficionados a la cocina tradicional que buscan rescatar recetas olvidadas."}'></include>
+
+                <include src="./views/participant-card.html" locals='{"image": "./assets/images/vecinos.jpg", "imageAlt": "Card image Asociación de Vecinos", "name": "Asociación de Vecinos \"El Fogón\"", "description": "Participarán con un taller colaborativo donde enseñarán recetas típicas de la comarca."}'></include>
+
+            </div>
+        </section>
+    </main>
+    <include src="./views/footer.html"></include>
+    <script type="module" src="./assets/scripts/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,44 @@
+@use "../variables";
+@use"../dependencies";
+
+// Minimal reset for atomic CSS approach
+* {
+  box-sizing: border-box;
+}
+
+// Basic body styles
+body {
+  margin: 0;
+  font-family: variables.$font-family-sans-serif;
+}
+
+@layer components {
+  .nav-link {
+    color: var(--color-gray-700);
+    font-weight: var(--font-weight-medium);
+    transition-property: color;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+    
+    &:hover {
+      color: var(--color-uoc-corporate);
+    }
+  }
+
+  .hamburger-line {
+    display: block;
+    width: 1.5rem;
+    height: 0.125rem;
+    background-color: var(--color-gray-700);
+  }
+
+  .menu-container {
+    max-width: 80rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+}

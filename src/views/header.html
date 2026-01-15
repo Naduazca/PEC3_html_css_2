@@ -1,0 +1,31 @@
+<header class="bg-white shadow-sm border-b border-gray-200">
+  <nav class="menu-container flex items-center justify-between">
+    <a href="./index.html" class="text-2xl font-bold text-[#000078] hover:text-[#73edff] transition-colors">
+      Cocina Tradicional
+    </a>
+    
+    <!-- Menú hamburguesa -->
+    <button id="menu-toggle" class="lg:hidden flex flex-col gap-1.5 p-2" aria-label="Toggle menu">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+    
+    <!-- Navbar -->
+    <ul class="hidden lg:flex gap-6">
+      <li><a href="./articulo.html" class="nav-link">Artículo</a></li>
+      <li><a href="./participantes.html" class="nav-link">Participantes</a></li>
+      <li><a href="./contestants.html" class="nav-link">Contestants</a></li>
+    </ul>
+  </nav>
+  
+  <!-- Menú móvil-->
+  <div id="mobile-menu" class="hidden lg:hidden border-t border-gray-200">
+    <ul class="menu-container flex flex-col gap-4">
+      <li><a href="./index.html" class="nav-link block">Inicio</a></li>
+      <li><a href="./articulo.html" class="nav-link block">Artículo</a></li>
+      <li><a href="./participantes.html" class="nav-link block">Participantes</a></li>
+      <li><a href="./contestants.html" class="nav-link block">Contestants</a></li>
+    </ul>
+  </div>
+</header>
