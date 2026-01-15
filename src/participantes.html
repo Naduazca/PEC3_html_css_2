@@ -22,43 +22,75 @@
     <main class="menu-container py-8">
 
         <section aria-labelledby="participantes-title">
-            <include src="./views/breadcrumb.html" locals='{"pageName": "Participantes"}'></include>
+            <include src="./views/breadcrumb.html">Participantes</include>
 
             <h1 id="participantes-title" class="text-4xl font-bold text-gray-900 mb-8">Participantes en las Jornadas
             </h1>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
 
-                <include src="./views/participant-card.html"
-                    locals='{"image": "./assets/images/maria.jpg", "imageAlt": "Card image Maria", "name": "María Antúnez – Cocinera tradicional", "description": "Especialista en cocina de guisos y platos de cuchara. Más de 20 años investigando recetas locales transmitidas de generación en generación."}'>
-                </include>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
+                    <img class="w-full h-48 object-cover" src="./assets/images/maria.jpg" alt="Card image Maria">
+                    <div class="p-4">
+                        <h2 class="text-xl font-semibold mb-2 text-gray-900">María Antúnez – Cocinera tradicional</h2>
+                        <p class="text-gray-700">Especialista en cocina de guisos y platos de cuchara. Más de 20 años investigando recetas locales transmitidas de generación en generación.</p>
+                    </div>
+                </div>
 
-                <include src="./views/participant-card.html"
-                    locals='{"image": "./assets/images/julian.jpg", "imageAlt": "Card image Julián", "name": "Julián Herrera – Panadero artesano", "description": "Reconocido por su masa madre centenaria y por su defensa de los métodos de fermentación lenta.."}'>
-                </include>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
+                    <img class="w-full h-48 object-cover" src="./assets/images/julian.jpg" alt="Card image Julián">
+                    <div class="p-4">
+                        <h2 class="text-xl font-semibold mb-2 text-gray-900">Julián Herrera – Panadero artesano</h2>
+                        <p class="text-gray-700">Reconocido por su masa madre centenaria y por su defensa de los métodos de fermentación lenta..</p>
+                    </div>
+                </div>
 
-                <include src="./views/participant-card.html"
-                    locals='{"image": "./assets/images/laura_nerea.jpg", "imageAlt": "Card image Laura y Nerea", "name": "Laura y Nerea Campos – Repostería familiar", "description": "Hermanas y tercera generación de reposteras. Expertas en dulces festivos y repostería conventual."}'>
-                </include>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
+                    <img class="w-full h-48 object-cover" src="./assets/images/laura_nerea.jpg" alt="Card image Laura y Nerea">
+                    <div class="p-4">
+                        <h2 class="text-xl font-semibold mb-2 text-gray-900">Laura y Nerea Campos – Repostería familiar</h2>
+                        <p class="text-gray-700">Hermanas y tercera generación de reposteras. Expertas en dulces festivos y repostería conventual.</p>
+                    </div>
+                </div>
 
-                <include src="./views/participant-card.html"
-                    locals='{"image": "./assets/images/dr_felix.jpg", "imageAlt": "Card image Dr. Félix Montoro", "name": "Dr. Félix Montoro – Historiador gastronómico", "description": "Investigador de la evolución culinaria en regiones rurales y del papel de la comida como elemento cultural."}'>
-                </include>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
+                    <img class="w-full h-48 object-cover" src="./assets/images/dr_felix.jpg" alt="Card image Dr. Félix Montoro">
+                    <div class="p-4">
+                        <h2 class="text-xl font-semibold mb-2 text-gray-900">Dr. Félix Montoro – Historiador gastronómico</h2>
+                        <p class="text-gray-700">Investigador de la evolución culinaria en regiones rurales y del papel de la comida como elemento cultural.</p>
+                    </div>
+                </div>
 
-                <include src="./views/participant-card.html"
-                    locals='{"image": "./assets/images/pepe.jpg", "imageAlt": "Card image Pepe", "name": "Pepe \"El Brasa\" – Maestro parrillero", "description": "Conocido por su dominio de las técnicas de fuego directo y ahumados tradicionales."}'>
-                </include>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
+                    <img class="w-full h-48 object-cover" src="./assets/images/pepe.jpg" alt="Card image Pepe">
+                    <div class="p-4">
+                        <h2 class="text-xl font-semibold mb-2 text-gray-900">Pepe "El Brasa" – Maestro parrillero</h2>
+                        <p class="text-gray-700">Conocido por su dominio de las técnicas de fuego directo y ahumados tradicionales.</p>
+                    </div>
+                </div>
 
-                <include src="./views/participant-card.html"
-                    locals='{"image": "./assets/images/marta.jpg", "imageAlt": "Card image Marta", "name": "Marta Lozano – Agricultora ecológica", "description": "Dedicada al cultivo de productos locales de temporada. Ofrecerá una charla sobre ingredientes tradicionales y sostenibilidad."}'>
-                </include>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
+                    <img class="w-full h-48 object-cover" src="./assets/images/marta.jpg" alt="Card image Marta">
+                    <div class="p-4">
+                        <h2 class="text-xl font-semibold mb-2 text-gray-900">Marta Lozano – Agricultora ecológica</h2>
+                        <p class="text-gray-700">Dedicada al cultivo de productos locales de temporada. Ofrecerá una charla sobre ingredientes tradicionales y sostenibilidad.</p>
+                    </div>
+                </div>
 
-                <include src="./views/participant-card.html"
-                    locals='{"image": "./assets/images/cucharones_unidos.jpg", "imageAlt": "Card image Colectivo Cucharones Unidos", "name": "Colectivo \"Cucharones Unidos\"", "description": "Grupo organizador formado por aficionados a la cocina tradicional que buscan rescatar recetas olvidadas."}'>
-                </include>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
+                    <img class="w-full h-48 object-cover" src="./assets/images/cucharones_unidos.jpg" alt="Card image Colectivo Cucharones Unidos">
+                    <div class="p-4">
+                        <h2 class="text-xl font-semibold mb-2 text-gray-900">Colectivo "Cucharones Unidos"</h2>
+                        <p class="text-gray-700">Grupo organizador formado por aficionados a la cocina tradicional que buscan rescatar recetas olvidadas.</p>
+                    </div>
+                </div>
 
-                <include src="./views/participant-card.html"
-                    locals='{"image": "./assets/images/vecinos.jpg", "imageAlt": "Card image Asociación de Vecinos", "name": "Asociación de Vecinos \"El Fogón\"", "description": "Participarán con un taller colaborativo donde enseñarán recetas típicas de la comarca."}'>
-                </include>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
+                    <img class="w-full h-48 object-cover" src="./assets/images/vecinos.jpg" alt="Card image Asociación de Vecinos">
+                    <div class="p-4">
+                        <h2 class="text-xl font-semibold mb-2 text-gray-900">Asociación de Vecinos "El Fogón"</h2>
+                        <p class="text-gray-700">Participarán con un taller colaborativo donde enseñarán recetas típicas de la comarca.</p>
+                    </div>
+                </div>
 
             </div>
         </section>

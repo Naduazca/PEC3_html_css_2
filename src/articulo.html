@@ -18,7 +18,7 @@
 <body>
     <include src="./views/header.html"></include>
     <main class="menu-container py-8">
-        <include src="./views/breadcrumb.html" locals='{"pageName": "Articulo"}'></include>
+        <include src="./views/breadcrumb.html">Articulo</include>
         <article class="bg-uoc-black p-8" aria-labelledby="articulo-title">
             <header class="mb-8">
                 <h1 id="articulo-title" class="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">Tradición,
@@ -46,17 +46,29 @@
                 <div class="md:col-span-2">
                     <hr class="border-t border-gray-300 my-6" />
                     <ol class="space-y-6">
-                        <include src="./views/numbered-item.html" number="1" title="Programa variado"
-                            description="Charlas, talleres y degustaciones diseñadas para mostrar técnicas y recetas tradicionales con ingredientes locales.">
-                        </include>
+                        <li class="flex gap-4">
+                            <span class="flex-shrink-0 w-8 h-8 bg-gray-800 text-white rounded-full flex items-center justify-center font-bold">1</span>
+                            <div class="flex-1">
+                                <h2 class="text-xl font-semibold mb-2">Programa variado</h2>
+                                <p class="text-gray-700">Charlas, talleres y degustaciones diseñadas para mostrar técnicas y recetas tradicionales con ingredientes locales.</p>
+                            </div>
+                        </li>
 
-                        <include src="./views/numbered-item.html" number="2" title="Talleres prácticos"
-                            description="Sesiones donde los asistentes pueden aprender a cocinar platos de cuchara, panes y repostería tradicional.">
-                        </include>
+                        <li class="flex gap-4">
+                            <span class="flex-shrink-0 w-8 h-8 bg-gray-800 text-white rounded-full flex items-center justify-center font-bold">2</span>
+                            <div class="flex-1">
+                                <h2 class="text-xl font-semibold mb-2">Talleres prácticos</h2>
+                                <p class="text-gray-700">Sesiones donde los asistentes pueden aprender a cocinar platos de cuchara, panes y repostería tradicional.</p>
+                            </div>
+                        </li>
 
-                        <include src="./views/numbered-item.html" number="3" title="Degustaciones"
-                            description="Espacios de cata para descubrir sabores locales y productos de temporada, apoyando a productores de la zona.">
-                        </include>
+                        <li class="flex gap-4">
+                            <span class="flex-shrink-0 w-8 h-8 bg-gray-800 text-white rounded-full flex items-center justify-center font-bold">3</span>
+                            <div class="flex-1">
+                                <h2 class="text-xl font-semibold mb-2">Degustaciones</h2>
+                                <p class="text-gray-700">Espacios de cata para descubrir sabores locales y productos de temporada, apoyando a productores de la zona.</p>
+                            </div>
+                        </li>
                     </ol>
                     <hr class="border-t border-gray-300 my-6" />
 
