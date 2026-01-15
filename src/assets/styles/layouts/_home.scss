@@ -1,12 +1,11 @@
 @use "../variables";
 @use"../dependencies";
 
-// Minimal reset for atomic CSS approach
 * {
   box-sizing: border-box;
 }
 
-// Basic body styles
+
 body {
   margin: 0;
   font-family: variables.$font-family-sans-serif;
